@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.Python
+.phase_diffusion_notes_pandoc.md
